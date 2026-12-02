@@ -934,6 +934,229 @@ const batch16 = [
       { label: "Book Now", to: "/book-now" },
     ],
   },
+  // ---------------------------------------------------------- 2026-12-01 (live)
+  {
+    slug: "hosting-holiday-party-at-home-guest-rides-northern-virginia",
+    title: "Hosting a Holiday Party at Home in Northern Virginia: A Ride Plan for Your Guests",
+    metaTitle: "Holiday Party at Home: Guest Ride Plan | IAD Airport Limo",
+    metaDescription:
+      "Hosting a holiday party at home in Loudoun or Fairfax? How to plan guest shuttles, Silver Line pickups and rides home without a parking scramble.",
+    datePublished: "2026-12-01",
+    readTime: "7 min read",
+    excerpt:
+      "Office parties get a shuttle plan. House parties usually get a crowded cul-de-sac and a few guests deciding at midnight how to get home. Here is how hosts in Northern Virginia can plan the rides as carefully as the menu.",
+    image: "/images/blog/scenario-doorman.webp",
+    intro: [
+      "December is the month people open their homes. Across Ashburn, Reston, Herndon, McLean and Great Falls, hosts plan open houses, neighborhood parties and family gatherings that bring twenty or forty people to one address for an evening. The food and the guest list get weeks of attention. How everyone arrives and gets home usually gets very little.",
+      "Company holiday parties have a familiar transportation playbook. A party in a private home is different: there is no hotel valet, no venue lot and no event coordinator. This guide covers the practical options for a host who wants guests to arrive easily and leave without anyone having to drive after a festive evening.",
+    ],
+    sections: [
+      {
+        heading: "Why a House Party Needs a Ride Plan",
+        paragraphs: [
+          "Most Northern Virginia neighborhoods were not designed for forty cars arriving at once. Townhouse communities often have assigned spaces and limited visitor parking, many HOAs have rules about street and overflow parking, and the winding lanes and long driveways of western Loudoun and Great Falls can be hard to find, and harder to turn around in, after dark. In December it is dark by late afternoon, which makes unfamiliar streets that much harder.",
+          "Then there is the end of the night. A host can keep an eye on who is driving, but cannot make everyone's decisions for them. A ride plan that is already booked before the first guest arrives takes that question off the table.",
+        ],
+      },
+      {
+        heading: "Option One: A Shuttle From a Single Meeting Point",
+        paragraphs: [
+          "If parking at the house is the main problem, the simplest fix is a shuttle loop. Guests park at a place where they are allowed to leave a car for the evening, such as a community clubhouse lot you have permission to use, or meet at a hotel or Metro station. A Mercedes Sprinter van on an hourly booking runs between that point and your front door for the arrival window, then again at the end of the night.",
+          "Tell guests the meeting point, the arrival window and the time of the last run home in the invitation. When the schedule is written down, guests plan around it rather than each improvising their own way there.",
+        ],
+      },
+      {
+        heading: "Option Two: Scheduled Rides Home",
+        paragraphs: [
+          "Some hosts are happy for guests to arrive on their own and only want the ride home covered. In that case, book cars for set departure times, for example one run around 9 p.m. for guests with young children or early mornings and another closer to the end of the party. A sedan or SUV takes a couple or a small household home, and a Sprinter can drop several neighbors or friends who live in the same direction.",
+          "Guests who drove themselves can leave their car at your house overnight and collect it the next day. Let neighbors know ahead of time if a few extra cars will stay parked on the street until morning.",
+        ],
+      },
+      {
+        heading: "Guests Arriving on the Silver Line",
+        paragraphs: [
+          "Since the Silver Line was extended into Loudoun County, guests coming from DC or Arlington can ride Metro to Reston Town Center, Herndon, Innovation Center, Loudoun Gateway or Ashburn. The last stretch from the station to a residential neighborhood is the hard part, especially on a cold night with gifts or a dish to carry.",
+          "A pre-booked pickup at the station closes that gap. Give us the station and an approximate arrival time and the chauffeur collects the group there; on the way home, the same booking can return guests to the station or take them all the way to their door.",
+        ],
+      },
+      {
+        heading: "Out-of-Town Family Staying Near Dulles",
+        paragraphs: [
+          "December parties often double as family reunions, and relatives who flew into Dulles frequently stay at a hotel near the airport, in Reston or in Tysons rather than at the house. Many arrive without a car. A pickup at the hotel lobby before the party and a drop-off back at the hotel afterward keeps them independent, and nobody in the family has to make an extra round trip at the end of a long evening.",
+          "If the same relatives are flying out a day or two later, the airport ride can be booked at the same time so the whole visit is handled in one reservation.",
+        ],
+      },
+      {
+        heading: "Timing and Hourly Bookings",
+        paragraphs: [
+          "Shuttle loops and on-call evening service are booked by the hour, while a single ride home from your address is booked point to point. When you call, have these details ready:",
+        ],
+        list: [
+          "The party address and any gate codes or directions for finding the house after dark.",
+          "The meeting point, station or hotel guests will be picked up from.",
+          "The arrival window and the time you want the last ride home to leave.",
+          "A rough guest count for each run, so the vehicle size fits.",
+          "A contact number for the host or a designated helper on the night.",
+        ],
+      },
+      {
+        heading: "Choosing Vehicles",
+        paragraphs: [
+          "A Mercedes Sprinter seats up to 13 passengers and is the usual choice for a shuttle loop or a shared ride home. For smaller groups, a Chevrolet Suburban seats five and a Lincoln Navigator seats six, while a Business Sedan such as a Mercedes-Benz E-Class suits a couple. Larger parties sometimes pair a Sprinter for the loop with a sedan for guests heading in a different direction.",
+          "Hosts often cover the cost as part of the party. If a group of friends would rather share it, the split is simple to work out once the rate is confirmed in writing when you book.",
+        ],
+      },
+      {
+        heading: "Changes, Cancellations and Booking",
+        paragraphs: [
+          "Sedans and SUVs can be cancelled free of charge up to 3 hours before pickup, and Sprinter vans and special-event bookings up to 12 hours before. If the party runs long, let the chauffeur or dispatch know before the booked end time and the booking can be extended when the vehicle is available. December Friday and Saturday evenings are among the busiest nights of the year, so book as soon as the date is set. Reserve online or call (877) 609-1919.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "Can you run a shuttle between a parking area and my house during a party?",
+        answer:
+          "Yes. A Sprinter van booked by the hour can loop between a meeting point and your address during the arrival window and again at the end of the night. Make sure guests are allowed to park at the meeting point for the evening.",
+      },
+      {
+        question: "Can you pick up guests from a Silver Line station?",
+        answer:
+          "Yes. Give us the station, such as Reston Town Center, Herndon, Innovation Center, Loudoun Gateway or Ashburn, and an approximate arrival time. The chauffeur collects the group at the station and can take them back to the station or home afterward.",
+      },
+      {
+        question: "Do I have to book the car for the whole evening?",
+        answer:
+          "No. If you only need rides home, book cars for set departure times. Hourly service is for shuttle loops or a vehicle on call for the evening.",
+      },
+      {
+        question: "What happens if the party runs later than planned?",
+        answer:
+          "Let the chauffeur or dispatch know before the booked end time. The booking can be extended when the vehicle is available.",
+      },
+      {
+        question: "How far ahead should I book for a December party?",
+        answer:
+          "As soon as your date is set. December weekend evenings fill early with office parties, holiday events and airport runs, especially the weekends before Christmas.",
+      },
+    ],
+    relatedLinks: [
+      { label: "Northern Virginia Hourly Chauffeur Service", to: "/northern-virginia-hourly-chauffeur-service" },
+      { label: "Corporate Holiday Party Transportation Guide", to: "/blog/corporate-holiday-party-transportation-planning-guide" },
+      { label: "How to Split the Cost of a Group Ride", to: "/blog/how-to-split-limo-cost-group-trip-guide" },
+      { label: "Mercedes Sprinter Vans", to: "/vehicles/sprinters" },
+      { label: "Fleet", to: "/fleet" },
+      { label: "Book Now", to: "/book-now" },
+    ],
+  },
+  // ---------------------------------------------------------- 2026-12-01 (live)
+  {
+    slug: "military-holiday-leave-dulles-airport-pickup-guide",
+    title: "Home for the Holidays on Military Leave: A Dulles Pickup Guide",
+    metaTitle: "Military Holiday Leave: Dulles Pickup Guide | IAD Limo",
+    metaDescription:
+      "Coming home on holiday leave through Dulles, or heading back after? How to book IAD pickups when leave dates shift, with room for bags and family.",
+    datePublished: "2026-12-01",
+    readTime: "7 min read",
+    excerpt:
+      "Holiday leave rarely runs to a neat schedule. Dates firm up late, flights connect from overseas and the bags are bigger than a normal trip. Here is how to plan the ride to and from Dulles around all of that.",
+    image: "/images/blog/scenario-airport-pickup-1.webp",
+    intro: [
+      "Every December, service members fly home to Northern Virginia for holiday leave, and service members stationed here fly out to see family elsewhere. Dulles sits in the middle of both trips. It is the region's main international gateway, so it is often where someone returning from an overseas assignment first lands back in the United States, and it is a convenient departure airport for personnel at Fort Belvoir, Quantico and the Pentagon.",
+      "Leave travel has a few habits that a regular vacation does not: dates that are approved late or move, long connecting itineraries, and duffels or extra bags that do not fit in a small car. This guide covers how to plan the Dulles ride around those, whether you are the one coming home or the family waiting for them.",
+    ],
+    sections: [
+      {
+        heading: "Booking When Leave Dates Are Not Final",
+        paragraphs: [
+          "Leave dates are set by the unit and command, and they can shift after travel is booked. That is not a reason to wait on the ground transportation. Book the pickup as soon as you have a flight, and if the dates or the flight change, call dispatch and the pickup moves with it.",
+          "Cancellation terms are simple: sedans and SUVs can be cancelled free of charge up to 3 hours before pickup, and Sprinter vans up to 12 hours before. Your rate is confirmed in writing when you book.",
+        ],
+      },
+      {
+        heading: "Landing at Dulles From Overseas",
+        paragraphs: [
+          "A service member flying home from an overseas assignment usually lands on an international flight and clears U.S. Customs and Border Protection at Dulles before reaching the arrivals area. Depending on the time of day and how many flights land together, that can take a while. Our chauffeurs track the flight and time the pickup to the actual landing, and international arrivals include 60 minutes of complimentary waiting after touchdown.",
+          "Long connecting itineraries also mean late arrivals and missed connections. Because the flight is tracked, a delayed or rebooked arrival does not leave anyone stranded at the curb. If the connection changes to a different flight, send the new flight number to dispatch.",
+        ],
+      },
+      {
+        heading: "Domestic Arrivals and Meeting the Family",
+        paragraphs: [
+          "Domestic arrivals include 45 minutes of complimentary waiting after landing. Many families want to be there when someone walks out of arrivals rather than waiting at home. That works well with a booked car: the family rides to Dulles together, meets the traveler inside, and everyone rides home in the same vehicle without anyone circling the terminal or paying for the garage.",
+          "If the plan is a quiet arrival instead, the chauffeur meets the traveler and drives straight to the family's address, whether that is in Loudoun, Fairfax, Prince William or across the river in Maryland.",
+        ],
+      },
+      {
+        heading: "Bags, Duffels and Gear",
+        paragraphs: [
+          "Leave travel often means more luggage than a normal trip: a large duffel or two, a carry-on and sometimes gifts bought along the way. Tell us roughly what is coming when you book so the vehicle fits it. A Chevrolet Suburban seats five with room for five bags and a Lincoln Navigator seats six with five bags. A family group meeting the traveler can ride in a Mercedes Sprinter, which seats up to 13 passengers with room for luggage.",
+          "Check your airline's baggage rules for military travelers before you fly, since allowances vary by airline and by whether the travel is official or personal.",
+        ],
+      },
+      {
+        heading: "Heading Back After Leave",
+        paragraphs: [
+          "The return trip is the one that gets forgotten. Leave often ends right after New Year's, when early January flights out of Dulles are busy and winter weather is possible. Book the departure at the same time as the arrival so both trips are in one reservation with one dispatch team.",
+          "For service members stationed in the region who are flying out for leave, the same applies in reverse. A pickup at your home or an address you choose near Fort Belvoir, Quantico or the Pentagon, timed against your flight, saves leaving a car in long-term parking for two weeks. If you want a pickup on an installation itself, ask about access when you book, since base entry rules for civilian vehicles are set by each installation.",
+        ],
+      },
+      {
+        heading: "A Short Checklist Before You Fly",
+        paragraphs: [
+          "A few minutes of planning makes the arrival easy:",
+        ],
+        list: [
+          "Book the pickup as soon as you have a flight, and add the return trip to the same reservation.",
+          "Send dispatch the flight number, not just the arrival time, so the flight can be tracked.",
+          "Share the number of passengers and bags so the vehicle is sized correctly.",
+          "Give a family member's phone number as a backup contact in case your phone is off after a long flight.",
+          "Update dispatch if leave dates or flights change.",
+        ],
+      },
+      {
+        heading: "Booking Your Leave Travel",
+        paragraphs: [
+          "The second half of December and the first days of January are among the busiest weeks of the year at Dulles, so book as early as your dates allow. Dispatch is answered around the clock for changes and late arrivals. Reserve online or call (877) 609-1919.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "What if my leave dates change after I book?",
+        answer:
+          "Call dispatch and the pickup can be moved to the new date or flight. Sedans and SUVs can be cancelled free up to 3 hours before pickup, and Sprinter vans up to 12 hours before.",
+      },
+      {
+        question: "How long will the chauffeur wait if I am clearing customs?",
+        answer:
+          "International arrivals include 60 minutes of complimentary waiting after the flight lands, and domestic arrivals include 45 minutes. The flight is tracked, so delays do not count against you.",
+      },
+      {
+        question: "Can my family ride along to meet me at Dulles?",
+        answer:
+          "Yes. Book a vehicle large enough for the family and the traveler's bags. Everyone can ride to the airport together and home together.",
+      },
+      {
+        question: "Can you pick me up on base?",
+        answer:
+          "Ask about access when you book, since each installation sets its own entry rules for civilian vehicles. Otherwise we can pick you up at an off-base address you choose.",
+      },
+      {
+        question: "Which vehicle fits a lot of luggage?",
+        answer:
+          "A Chevrolet Suburban or Lincoln Navigator handles five bags. For a family group plus luggage, a Mercedes Sprinter seats up to 13 passengers with room for bags.",
+      },
+    ],
+    relatedLinks: [
+      { label: "Military Family Transportation Guide: Quantico", to: "/blog/military-family-transportation-guide-quantico-pcs-graduations" },
+      { label: "Fort Belvoir Visitor Transportation", to: "/fort-belvoir-visitor-transportation" },
+      { label: "Quantico Marine Corps Base Transportation", to: "/quantico-marine-corps-base-transportation" },
+      { label: "Dulles International Arrivals, Step by Step", to: "/blog/dulles-international-arrivals-step-by-step" },
+      { label: "Airport Transfers", to: "/airport-transfer" },
+      { label: "Book Now", to: "/book-now" },
+    ],
+  },
 ];
 
 export default batch16;
