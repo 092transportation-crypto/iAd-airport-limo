@@ -1009,7 +1009,7 @@ const batch16 = [
       {
         heading: "Changes, Cancellations and Booking",
         paragraphs: [
-          "Sedans and SUVs can be cancelled free of charge up to 3 hours before pickup, and Sprinter vans and special-event bookings up to 12 hours before. If the party runs long, let the chauffeur or dispatch know before the booked end time and the booking can be extended when the vehicle is available. December Friday and Saturday evenings are among the busiest nights of the year, so book as soon as the date is set. Reserve online or call (877) 609-1919.",
+          "Cancellation terms are listed in our Terms. If the party runs long, let the chauffeur or dispatch know before the booked end time and the booking can be extended when the vehicle is available. December Friday and Saturday evenings are among the busiest nights of the year, so book as soon as the date is set. Reserve online or call (877) 609-1919.",
         ],
       },
     ],
@@ -1041,6 +1041,7 @@ const batch16 = [
       },
     ],
     relatedLinks: [
+      { label: "Terms & Cancellation Policy", to: "/terms" },
       { label: "Northern Virginia Hourly Chauffeur Service", to: "/northern-virginia-hourly-chauffeur-service" },
       { label: "Corporate Holiday Party Transportation Guide", to: "/blog/corporate-holiday-party-transportation-planning-guide" },
       { label: "How to Split the Cost of a Group Ride", to: "/blog/how-to-split-limo-cost-group-trip-guide" },
@@ -1070,7 +1071,7 @@ const batch16 = [
         heading: "Booking When Leave Dates Are Not Final",
         paragraphs: [
           "Leave dates are set by the unit and command, and they can shift after travel is booked. That is not a reason to wait on the ground transportation. Book the pickup as soon as you have a flight, and if the dates or the flight change, call dispatch and the pickup moves with it.",
-          "Cancellation terms are simple: sedans and SUVs can be cancelled free of charge up to 3 hours before pickup, and Sprinter vans up to 12 hours before. Your rate is confirmed in writing when you book.",
+          "Cancellation terms are listed in our Terms. Your rate is confirmed in writing when you book.",
         ],
       },
       {
@@ -1125,7 +1126,7 @@ const batch16 = [
       {
         question: "What if my leave dates change after I book?",
         answer:
-          "Call dispatch and the pickup can be moved to the new date or flight. Sedans and SUVs can be cancelled free up to 3 hours before pickup, and Sprinter vans up to 12 hours before.",
+          "Call dispatch and the pickup can be moved to the new date or flight. Cancellation terms are listed in our Terms.",
       },
       {
         question: "How long will the chauffeur wait if I am clearing customs?",
@@ -1149,6 +1150,7 @@ const batch16 = [
       },
     ],
     relatedLinks: [
+      { label: "Terms & Cancellation Policy", to: "/terms" },
       { label: "Military Family Transportation Guide: Quantico", to: "/blog/military-family-transportation-guide-quantico-pcs-graduations" },
       { label: "Fort Belvoir Visitor Transportation", to: "/fort-belvoir-visitor-transportation" },
       { label: "Quantico Marine Corps Base Transportation", to: "/quantico-marine-corps-base-transportation" },
