@@ -47,6 +47,8 @@ const venuesData = require(path.join(SRC, "data", "venuesData.js")).default;
 const { GUIDES } = require(path.join(SRC, "data", "guides.js"));
 // Default export = live posts only (scheduled future posts filtered out).
 const blogPosts = require(path.join(SRC, "data", "blogData.js")).default;
+// Posts published from HQ (scripts/fetchHqBlogPosts.js): lastmod = publish date.
+const HQ_SLUGS = new Set(require(path.join(SRC, "data", "blogDataHq.js")).HQ_BLOG_POSTS.map((p) => p.slug));
 
 const OUT_PATH = path.join(ROOT, "public", "sitemap-static.xml");
 
@@ -118,7 +120,8 @@ for (const g of GUIDES) add(`/${g.slug}`, { priority: "0.7" });
 
 // --- Blog ---
 add("/blog", { priority: "0.7", changefreq: "weekly" });
-for (const post of blogPosts) add(`/blog/${post.slug}`, { priority: "0.6" });
+for (const post of blogPosts)
+  add(`/blog/${post.slug}`, { priority: "0.6", lastmod: HQ_SLUGS.has(post.slug) ? post.datePublished : undefined });
 
 // De-duplicate by loc, preserving first occurrence.
 const seen = new Set();

@@ -18,6 +18,8 @@ import batch14 from './blogDataBatch14';
 import batch15 from './blogDataBatch15';
 import batch16 from './blogDataBatch16';
 import batch18 from './blogDataBatch18';
+// Posts published from HQ (generated at build time by scripts/fetchHqBlogPosts.js).
+import hqPosts from './blogDataHq';
 import { isPublished } from '../lib/publishSchedule';
 
 // Every post, including ones scheduled for a future date. Only tooling that
@@ -2612,6 +2614,7 @@ export const ALL_BLOG_POSTS = [
   ...batch15,
   ...batch16,
   ...batch18,
+  ...hqPosts,
 ];
 
 // Live posts only: posts flagged `scheduled: true` whose datePublished is after

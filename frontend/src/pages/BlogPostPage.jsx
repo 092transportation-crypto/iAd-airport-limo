@@ -86,6 +86,15 @@ const BlogPostPage = ({ slug, guideSlug }) => {
                   {sub.paragraphs.map((para, spIdx) => (
                     <p key={spIdx} className="text-white/70 text-base sm:text-lg leading-relaxed mb-6">{para}</p>
                   ))}
+                  {sub.list && (
+                    <ul className="space-y-3 mb-6">
+                      {sub.list.map((item, lIdx) => (
+                        <li key={lIdx} className="flex items-start gap-3 text-white/70 text-base sm:text-lg">
+                          <ChevronRight className="w-4 h-4 mt-1.5 flex-shrink-0 text-white/40" /> {item}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                 </div>
               ))}
             </div>
